@@ -15,7 +15,8 @@ export default defineConfig(({ isSsrBuild }) => ({
         rollupOptions: {
           input: {
             main: resolve(__dirname, 'index.html'),
-            notes: resolve(__dirname, 'notes/index.html')
+            notes: resolve(__dirname, 'notes/index.html'),
+            ru: resolve(__dirname, 'ru/index.html')
           }
         }
       }

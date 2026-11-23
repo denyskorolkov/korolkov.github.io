@@ -3,6 +3,7 @@ export default {
   content: [
     './index.html',
     './notes/index.html',
+    './ru/index.html',
     './src/**/*.{js,ts,jsx,tsx}'
   ],
   theme: {

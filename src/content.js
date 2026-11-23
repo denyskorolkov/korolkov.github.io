@@ -112,6 +112,26 @@ export const PROCESS = {
     'Most real work is both: a fixed spine where nothing may vary, and room to play around it. Routine Run is built for exactly that, which is why every run can change the routine.'
 };
 
+/* The Process map: the first thing I make for a business. One paragraph on
+ * what it is, no price on the page. The steps are only an example of what a
+ * map looks like, not a client. Russian twin: PROCESS_MAP in content-ru.js. */
+export const PROCESS_MAP = {
+  heading: 'Process map',
+  body:
+    'A Process map is a one-page picture of how work really runs in your business, step by step: who does what, in what order, and where a person has to decide. Not the version in a manual, the one that happens on a Tuesday. Once it is on one page, you can see what a system or AI can take over and what has to stay with a person.',
+  exampleLabel: 'An example, a small repair shop',
+  decideLabel: 'A person decides',
+  example: [
+    { text: 'A customer calls' },
+    { text: 'Write down what is broken' },
+    { text: 'Quote a price', decide: true },
+    { text: 'Order the part' },
+    { text: 'Do the repair' },
+    { text: 'Call the customer back' }
+  ],
+  cta: { label: 'Ask for a map of your business', href: '#contact' }
+};
+
 /* Mathematics as a hobby, and the habit of drawing connections.
  * The Structed interview model is described without figures: Structed
  * numbers are not published without Marina's approval. History parallels
@@ -132,11 +152,11 @@ export const CONNECTIONS = {
   math: {
     title: 'The mathematics of an interview',
     where: 'Structed AI',
-    lead: 'Structed talks to your client for you and brings back a detailed brief for any marketing project, even when the client struggles to explain what they need. Under it sits the question of when to stop asking.',
+    lead: 'Structed AI talked to a client for you and brought back a detailed brief for any marketing project, even when the client struggled to explain what they needed. Under it sat the question of when to stop asking.',
     paragraphs: [
       'I treated a client interview as a finite set of things the brief still needs. Each question either lands on one of them or it does not.',
       'The chance of landing splits into three factors: did we aim at something still open, does the client know it, did the agent write it down. When results drop, they drop in exactly one of the three, and each one is fixed by different work.',
-      'The real curve sits between two bounds, a planner with perfect memory and one with none. And when to stop asking falls out of a single rule instead of a guess.'
+      'The real curve sat between two bounds, a planner with perfect memory and one with none. And when to stop asking fell out of a single rule instead of a guess.'
     ],
     formulas: ['h = α · β · γ', 'keep asking while h(t)\u00A0\u2265\u00A0c\u00A0/\u00A0u'],
     legend: 'α aimed at something open · β the client knows · γ it got recorded · c the cost of asking · u the value of an answer'
@@ -348,7 +368,7 @@ export const PATH = {
     { key: 'groupon', name: 'Groupon', body: 'Launched the merchant booking platform from zero.' },
     { key: 'autodesk', name: 'Autodesk', body: 'Checkout and billing, a system under real load.' },
     { key: 'bigpanda', name: 'BigPanda', body: 'AI incident tooling for enterprise on-call teams.' },
-    { key: 'structed', name: 'Structed', body: 'The AI interview product, built as CTO.' }
+    { key: 'structed', name: 'Structed AI', body: 'The AI interview product. I was its CTO, December 2025 to October 2026.' }
   ],
   close:
     'Combined with AI, that experience is what lets me take a product all the way to production on my own.'
@@ -372,8 +392,9 @@ export const CONTACT = {
   ]
 };
 
-/* The three places the work lives. Structed is past: CTO until October 2026,
- * and it is never described in the present tense. */
+/* The three places the work lives. Structed AI is a past chapter: CTO from
+ * December 2025 to October 2026 (Fact-Ledger F-032). Always past tense, and
+ * only numbers that are in the Fact-Ledger. */
 export const WORKS = {
   heading: 'Where my work lives',
   items: [
@@ -403,11 +424,11 @@ export const WORKS = {
     {
       key: 'structed',
       name: 'Structed AI',
-      status: 'Built it as CTO · still involved',
+      status: 'Past chapter · CTO, December 2025 to October 2026',
       logo: '/structed-logo.svg',
       plain: true,
       body:
-        'One AI-led interview turns what a client carries in their head into a structured set of requirements, even when they cannot quite explain what they need. I designed it with the founder and took over all engineering.',
+        'One AI-led interview turned what a client carried in their head into a structured set of requirements, even when they could not quite explain what they needed. I designed it with the founder and took over all engineering. The founder runs it now.',
       links: [{ label: 'structed.ai', href: 'https://structed.ai' }]
     }
   ]
@@ -418,13 +439,13 @@ export const WORKS = {
  * post-mortems when the details are confirmed. */
 export const NOTES = [
   {
-    /* Dates from the structed-app git history; numbers only the ones already
-     * public in the approved LinkedIn Experience of 15 Oct 2026. */
+    /* Dates from the structed-app git history; numbers only the ones that are
+     * in the Fact-Ledger (F-025, F-027, F-032, F-067). */
     slug: 'structed-milestones',
-    title: 'Structed, milestone by milestone',
+    title: 'Structed AI, milestone by milestone',
     date: 'December 2025 to October 2026',
     body: [
-      'Structed turns one AI-led client interview into a structured set of requirements. I came in as CTO at the very start and I am still involved. These are the steps it took, in the order they happened.'
+      'Structed AI turned one AI-led client interview into a structured set of requirements. I was its CTO from December 2025 to October 2026. These are the steps it took, in the order they happened.'
     ],
     milestones: [
       { when: 'December 2025', what: 'Designed it with the founder from a blank page: the architecture and the agent concept. An outsourced team started on the base.' },
@@ -434,27 +455,27 @@ export const NOTES = [
       { when: 'June 2026', what: 'The domain taxonomy moved out of code into a database with its own admin, and an MCP server opened interviews to AI assistants.' },
       { when: 'July 2026', what: 'Paid accounts through Stripe, a moderation step before a brief reaches the client, deploys without downtime, and a security pass.' },
       { when: 'August 2026', what: 'Self-serve sign-up with a trial, organizations with seats, and test personas run against the live stack and compared run against run. Selected for the Grishin Robotics accelerator, cohort 4.' },
-      { when: '17 September 2026', what: 'Demo day in London. Marina pitched, and the product could show its own measurements.' },
-      { when: 'October 2026', what: 'Still involved.' }
+      { when: 'September 2026', what: 'Demo day in London. Marina pitched, and the product could show its own measurements.' },
+      { when: 'October 2026', what: 'My time as CTO ended. Marina runs Structed AI from here.' }
     ],
     close:
       'Along the way: 16 professions and 100+ specializations living as data rather than code, replies down from 20–60 seconds to 1–13, and 1,400+ automated tests.'
   },
   {
-    /* From the structed-app git history (22 Aug to 17 Sep 2026), the
-     * approved LinkedIn line about cohort 4, and the public posts by Grishin
-     * Robotics and Marina Shmayger. Security fixes are described without
-     * specifics on purpose. */
-    slug: 'four-weeks-to-demo-day',
-    title: 'Four weeks to a demo day',
-    date: '17 September 2026',
+    /* From the structed-app git history and the Grishin Robotics cohort 4 line
+     * in the positioning canon. Counts that are not in the Fact-Ledger (teams,
+     * days, merged changes, the demo day date) are left out on purpose.
+     * Security fixes are described without specifics. */
+    slug: 'four-weeks-to-demo-day', // kept so shared links keep working
+    title: 'The weeks before a demo day',
+    date: 'September 2026',
     body: [
-      'In late August 2026 Structed joined the Grishin Robotics accelerator, cohort 4, in London: 22 teams, 30 days, then a demo day on 17 September at 22 Bishopsgate, three minutes each on stage.',
-      'Marina pitched. Her loop ran every week: pitch, get recorded, get feedback, watch it back, rebuild. Mine was the same loop for the product, as CTO: run an interview, measure it, fix what broke, run it again. Four weeks to turn Structed into something you could check rather than take on trust.',
+      'In late August 2026 Structed AI joined the Grishin Robotics accelerator, cohort 4, in London. The month ended with a demo day on stage.',
+      'Marina pitched. Her loop ran every week: pitch, get recorded, get feedback, watch it back, rebuild. Mine was the same loop for the product, as CTO: run an interview, measure it, fix what broke, run it again. A few weeks to turn Structed AI into something you could check rather than take on trust.',
       'Most of the work was measurement. A question in an interview either lands on something the brief still needs or it does not, so every interview got its hit-rate curve, the admin got a page to compare runs, and the question "did this change help" got answered as a probability instead of a p-value.',
       'Some of it was about not losing what the client said: a brief that quietly dropped facts the client had given, a finished answer lost to a single stray character, and an honest "I can’t answer that" that the agent never wrote down.',
-      'Some of it was for the client on the other side of the screen. The interview now tells people how far through they are, and shows them what the agent already knows so they can add to it. The rest was the security review you want done before anyone else looks.',
-      'Seventy changes merged between 22 August and demo day. None of them was a slide.'
+      'Some of it was for the client on the other side of the screen. The interview told people how far through they were, and showed them what the agent already knew so they could add to it. The rest was the security review you want done before anyone else looks.',
+      'None of those changes was a slide.'
     ]
   },
   {

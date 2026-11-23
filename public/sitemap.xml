@@ -1,8 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://korolkov.pro/</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-11-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://korolkov.pro/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://korolkov.pro/ru/" />
+  </url>
+  <url>
+    <loc>https://korolkov.pro/ru/</loc>
+    <lastmod>2026-11-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://korolkov.pro/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://korolkov.pro/ru/" />
   </url>
   <url>
     <loc>https://korolkov.pro/notes/</loc>

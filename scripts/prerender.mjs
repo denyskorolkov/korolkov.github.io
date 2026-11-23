@@ -9,7 +9,8 @@ const { render } = await import(pathToFileURL(resolve('.ssr-build/entry-server.j
 
 const pages = [
   ['home', 'docs/index.html'],
-  ['notes', 'docs/notes/index.html']
+  ['notes', 'docs/notes/index.html'],
+  ['ru', 'docs/ru/index.html']
 ];
 
 for (const [page, file] of pages) {

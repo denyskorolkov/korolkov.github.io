@@ -41,6 +41,70 @@ export const useMouseParallax = (sensitivity = 0.02) => {
   return position;
 };
 
+/* Shared by the English and Russian pages. */
+/* Every background has a 1920 px and a 960 px WebP. Phones take the small one. */
+export const responsive = (src, sizes = '100vw') => ({
+  src,
+  srcSet: `${src.replace('.webp', '-960.webp')} 960w, ${src} 1920w`,
+  sizes
+});
+
+export const SectionTitle = ({ children, gradient, aside }) => (
+  <div className="flex flex-wrap items-baseline justify-between gap-3">
+    <h2 className="text-2xl font-bold text-white sm:text-3xl md:text-4xl">
+      <span className={`bg-gradient-to-r ${gradient} bg-clip-text text-transparent`}>{children}</span>
+    </h2>
+    {aside}
+  </div>
+);
+
+/* A generated background image behind a whole section, fading into the
+ * page colour so text on top stays readable. */
+export const SectionBackdrop = ({ image, position = 'object-right', opacity = 'opacity-60', fade = 'down', className = 'inset-0' }) => (
+  <div className={`pointer-events-none absolute ${className}`} aria-hidden="true">
+    <img {...responsive(image)} alt="" loading="lazy" decoding="async" className={`h-full w-full object-cover ${position} ${opacity}`} />
+    <div
+      className={`absolute inset-0 ${
+        fade === 'up'
+          ? 'bg-gradient-to-t from-slate-950/10 via-slate-950/55 to-slate-950'
+          : fade === 'both'
+          ? 'bg-gradient-to-b from-slate-950 via-slate-950/40 to-slate-950'
+          : 'bg-gradient-to-b from-slate-950/20 via-slate-950/50 to-slate-950'
+      }`}
+    />
+  </div>
+);
+
+/* EN | RU switch. The English page lives at / and the Russian one at /ru/. */
+export const LangSwitch = ({ current }) => (
+  <div
+    role="group"
+    aria-label="Language"
+    className="flex items-center gap-0.5 rounded-full border border-slate-700/80 p-0.5 text-xs font-bold"
+  >
+    {[
+      ['en', 'EN', '/'],
+      ['ru', 'RU', '/ru/']
+    ].map(([code, label, href]) =>
+      current === code ? (
+        <span key={code} aria-current="true" className="rounded-full bg-white px-2.5 py-1.5 text-slate-900">
+          {label}
+        </span>
+      ) : (
+        <a
+          key={code}
+          href={href}
+          hrefLang={code}
+          lang={code}
+          className="flex min-h-[32px] items-center rounded-full px-2.5 py-1.5 text-slate-400 transition-colors hover:text-white"
+        >
+          {label}
+        </a>
+      )
+    )}
+  </div>
+);
+
 const GLASS = '.glass, .glass-warm, .glass-cool, .glass-gold, .glass-rim';
 const BEAT_MS = 110;
 
@@ -113,7 +177,7 @@ export function SiteHeader() {
   );
 }
 
-export function SiteFooter() {
+export function SiteFooter({ place = SITE.place }) {
   const social = [
     { href: SITE.links.github, label: 'GitHub', Icon: Github },
     { href: SITE.links.linkedin, label: 'LinkedIn', Icon: Linkedin },
@@ -127,7 +191,7 @@ export function SiteFooter() {
         <div className="text-center md:text-left">
           <h2 className="mb-1 text-lg font-bold text-white sm:text-xl">{SITE.name}</h2>
           <p className="text-xs text-slate-500 sm:text-sm">
-            {SITE.place} · © {new Date().getFullYear()}
+            {place} · © {new Date().getFullYear()}
           </p>
         </div>
 
