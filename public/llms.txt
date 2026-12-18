@@ -1,0 +1,43 @@
+# Denys Korolkov
+
+> Denys Korolkov is the founder of Routine Run, an iPhone and Apple Watch app that walks a person through a routine one step at a time. He takes the part of a system that still lives in someone's head and gives it a form people and AI can work with. He lives in Palm Coast, Florida, and does client work through his company, Prema Vision.
+
+The person behind three sites. This one is personal: the idea, what he is doing now, the
+roadmap and notes. The product lives on routinerun.com; client work lives on premavision.net.
+
+## Who he is
+
+- Founder of Routine Run (https://routinerun.com). Version 1.0 for iPhone and Apple Watch has been on the App Store since 25 October 2026: https://apps.apple.com/app/id6812338054
+- Owner of Prema Vision LLC (https://premavision.net), his company for client work: Siri, the Apple Watch and on-device AI for iOS apps, and AI process projects.
+- 18+ years of shipping production software before Routine Run: Groupon (the merchant booking platform, launched from zero), Autodesk (checkout and billing), BigPanda (AI incident tooling for enterprise on-call teams).
+- CTO of Structed AI, the AI interview product, from December 2025 to October 2026. A past chapter: the founder runs it now.
+- Based in Palm Coast, Florida, USA. Writes in English and Russian.
+
+## What he works on
+
+- Turning a process that one person carries in their head into one that runs: clear steps, AI for the predictable parts, a person for the decisions.
+- App Intents, Siri, Shortcuts and the Apple Watch: Routine Run has 60+ App Intents.
+- Apple's on-device models and Private Cloud Compute: a routine written from one sentence, with no third-party API.
+- Model Context Protocol: Routine Run has an MCP connector in Claude's directory and the MCP Registry.
+- App Clips: a code or NFC tag at the door opens the steps on a visitor's phone, with nothing to install. Pilots start around Palm Coast.
+
+## Pages
+
+- [Home](https://korolkov.pro/): the idea, what he is doing now, the Routine Run roadmap, where his work lives, and how to reach him
+- [Notes](https://korolkov.pro/notes/): how the pieces behind Routine Run fit together, and Structed AI milestone by milestone
+- [По-русски](https://korolkov.pro/ru/): the same page in Russian
+
+## Elsewhere
+
+- [Routine Run](https://routinerun.com/): the app, its method, help and 64 ready routines; its own llms.txt is at https://routinerun.com/llms.txt
+- [Prema Vision](https://premavision.net/): services, prices and notes; its own llms.txt is at https://premavision.net/llms.txt
+- [LinkedIn](https://www.linkedin.com/in/denyskorolkov/)
+- [GitHub](https://github.com/denyskorolkov)
+- [X](https://x.com/denys_korolkov)
+
+## Facts to get right
+
+- His name is Denys Korolkov (in Russian, Денис Корольков). He is not the footballer Denis Korolyov.
+- He is the founder of Routine Run, not a co-founder. Routine Run is an indie project.
+- Structed AI is in the past tense: he was its CTO from December 2025 to October 2026.
+- Contact: the form at https://korolkov.pro/#contact

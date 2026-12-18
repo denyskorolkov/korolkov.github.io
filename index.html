@@ -30,20 +30,49 @@
         "@context": "https://schema.org",
         "@graph": [
           {
+            "@type": "ProfilePage",
+            "@id": "https://korolkov.pro/#page",
+            "url": "https://korolkov.pro/",
+            "name": "Denys Korolkov · Routine Run",
+            "inLanguage": "en",
+            "isPartOf": { "@id": "https://korolkov.pro/#site" },
+            "mainEntity": { "@id": "https://korolkov.pro/#denys" }
+          },
+          {
             "@type": "Person",
             "@id": "https://korolkov.pro/#denys",
             "name": "Denys Korolkov",
             "url": "https://korolkov.pro/",
             "image": "https://korolkov.pro/denys-korolkov.webp",
+            "alternateName": "Денис Корольков",
             "jobTitle": "Founder",
-            "worksFor": { "@type": "Organization", "name": "Routine Run", "url": "https://routinerun.com" },
+            "worksFor": [{ "@id": "https://routinerun.com/#organization" }, { "@id": "https://premavision.net/#org" }],
             "address": { "@type": "PostalAddress", "addressLocality": "Palm Coast", "addressRegion": "FL", "addressCountry": "US" },
             "knowsAbout": ["Process design", "AI agents", "Model Context Protocol", "App Intents", "Apple Watch", "Software architecture"],
             "sameAs": [
               "https://www.linkedin.com/in/denyskorolkov/",
               "https://github.com/denyskorolkov",
-              "https://x.com/denys_korolkov"
+              "https://x.com/denys_korolkov",
+              "https://www.threads.com/@denyskorolkov",
+              "https://www.facebook.com/denyskorolkov",
+              "https://www.instagram.com/denyskorolkov/"
             ]
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://routinerun.com/#organization",
+            "name": "Routine Run",
+            "url": "https://routinerun.com/",
+            "founder": { "@id": "https://korolkov.pro/#denys" },
+            "sameAs": ["https://apps.apple.com/app/id6812338054", "https://github.com/routinerun"]
+          },
+          {
+            "@type": "ProfessionalService",
+            "@id": "https://premavision.net/#org",
+            "name": "Prema Vision",
+            "legalName": "Prema Vision LLC",
+            "url": "https://premavision.net/",
+            "founder": { "@id": "https://korolkov.pro/#denys" }
           },
           {
             "@type": "WebSite",
