@@ -363,7 +363,7 @@ export const STARS = {
 
 export const PATH = {
   heading: 'How I got here',
-  lead: 'Fifteen years of shipping production software before any of this.',
+  lead: '18+ years of shipping production software before any of this.',
   tiles: [
     { key: 'groupon', name: 'Groupon', body: 'Launched the merchant booking platform from zero.' },
     { key: 'autodesk', name: 'Autodesk', body: 'Checkout and billing, a system under real load.' },
